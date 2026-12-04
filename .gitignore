@@ -1,0 +1,4 @@
+listings.csv.gz
+*.csv.gz
+outputs/
+.ipynb_checkpoints/
