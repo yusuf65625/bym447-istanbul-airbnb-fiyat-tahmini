@@ -26,5 +26,4 @@ jupyter nbconvert --to notebook --execute bym447_istanbul_airbnb.ipynb
 ```
 Tüm rastgelelik `random_state = 42` ile sabitlenmiştir. Çalışma süresi 4 çekirdekli bir makinede yaklaşık 60 dakikadır. Tablolar `outputs/`, şekiller `figures/` klasörüne yazılır.
 
-## Yapay zekâ kullanımı
-Bu projede Claude (Anthropic) kullanılmıştır; ayrıntılı beyan raporun 11. bölümündedir.
+
